@@ -2,9 +2,9 @@ import type { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Systems Research @ IBA',
-    short_name: 'SR@IBA',
-    description: 'Research in systems design, architecture, and beyond.',
+    name: 'CSAIR: Computer Systems and Artificial Intelligence Research',
+    short_name: 'CSAIR',
+    description: 'Computer Systems and Artificial Intelligence Research.',
     start_url: '/',
     display: 'standalone',
     background_color: '#fafaf9',

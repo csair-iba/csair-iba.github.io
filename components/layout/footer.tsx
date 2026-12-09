@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { Logo } from '../ui/logo'
 
 const GITHUB_ORG = 'https://github.com/systems-resarch-at-iba'
 
@@ -15,10 +16,12 @@ export function Footer() {
       <div className="mx-auto max-w-[1120px] px-6">
         <div className="mb-12 grid grid-cols-1 gap-8 md:grid-cols-3">
           <div>
-            <div className="mb-2 font-display font-bold text-ink">IBA</div>
+            <div className="mb-3 text-ink">
+              <Logo kind="full" size={22} />
+            </div>
             <p className="font-serif text-sm text-ink-muted">
-              Systems Research: advancing the design and implementation of
-              systems for the next generation of computing.
+              Computer Systems and Artificial Intelligence Research: advancing the design and
+              implementation of systems for the next generation of computing.
             </p>
           </div>
 
@@ -58,7 +61,7 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 border-t border-hairline pt-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-sans text-xs text-ink-faint">
-            &copy; {currentYear} Systems Research @ IBA. All rights reserved.
+            &copy; {currentYear} CSAIR. All rights reserved.
           </p>
           <p className="font-mono text-xs text-ink-faint">
             build {COMMIT_SHA.slice(0, 7)}

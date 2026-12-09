@@ -1,6 +1,6 @@
-# Systems Research @ IBA
+# CSAIR
 
-The website for Systems Research at IBA: Next.js App Router, TypeScript, and Tailwind CSS v4.
+The website for CSAIR (Computer Systems and Artificial Intelligence Research) at IBA: Next.js App Router, TypeScript, and Tailwind CSS v4.
 
 ## Stack
 

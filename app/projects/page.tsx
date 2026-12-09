@@ -18,7 +18,7 @@ export default async function ProjectsPage() {
             Projects
           </h1>
           <p className="font-serif text-base text-ink-muted">
-            Open-source projects and research tools from the Systems Research @ IBA group.
+            Open-source projects and research tools from CSAIR.
           </p>
         </section>
 

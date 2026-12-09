@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Systems Research @ IBA: Design Tokens */
+/* CSAIR: Design Tokens */
 
 /* Fonts only: `inline` is required here so these resolve against the CSS
    variables next/font sets via className on <html> (--font-display etc.),
@@ -61,6 +61,13 @@
   --aurora-1: hsl(174.7 72% 52% / 0.34);
   --aurora-2: hsl(142.7 72% 52% / 0.289);
   --aurora-3: hsl(206.7 72% 52% / 0.289);
+  --logo-bar-top: #1d314f;
+  --logo-bar-bottom: #0386d6;
+}
+
+:root[data-theme='dark'] {
+  --logo-bar-top: #cbd5e1;
+  --logo-bar-bottom: #38bdf8;
 }
 
 @layer base {

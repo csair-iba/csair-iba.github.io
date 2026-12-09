@@ -46,8 +46,8 @@ export default async function LandingPage() {
       <Navigation />
       <main>
         <HeroSection
-          title="Systems Research"
-          subtitle="at IBA"
+          title="CSAIR"
+          subtitle="Computer Systems and Artificial Intelligence Research"
           description="Advancing the design and implementation of systems for the next generation of computing, where operating systems, processor architecture, and distributed infrastructure meet the demands of modern AI."
           primaryAction={{ label: 'Read the blog', href: '/blog' }}
           secondaryAction={{

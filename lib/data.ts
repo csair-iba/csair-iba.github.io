@@ -79,8 +79,13 @@ export const CONTRIBUTORS: Contributor[] = [
 // CONTRIBUTORS entry (derived, so the two lists can't drift apart) plus the
 // institutional byline used for group announcements.
 export const AUTHORS: Record<string, AuthorRef> = {
+  'csair-team': {
+    name: 'CSAIR Team',
+    slug: 'csair-team',
+    bio: 'The collective byline for group announcements and updates.',
+  },
   'systems-research-team': {
-    name: 'Systems Research Team',
+    name: 'CSAIR Team',
     slug: 'systems-research-team',
     bio: 'The collective byline for group announcements and updates.',
   },

@@ -19,11 +19,12 @@ export function HeroSection({
   return (
     <section className="mx-auto max-w-7xl px-6 py-12 md:py-24">
       <div className="max-w-4xl">
-        <h1 className="mb-4 font-display text-[clamp(48px,7vw,88px)] font-bold leading-tight tracking-tight text-ink">
+        <h1 className="mb-3 font-display text-[clamp(48px,7vw,88px)] font-bold leading-none tracking-tight text-ink">
           {title}
-          <br />
-          {subtitle}
         </h1>
+        <p className="mb-6 font-display text-[clamp(22px,3vw,34px)] font-semibold leading-snug tracking-tight text-ink-muted">
+          {subtitle}
+        </p>
 
         {description && (
           <p className="mb-10 max-w-2xl font-serif text-[clamp(17px,1.5vw,19px)] leading-relaxed text-ink-muted">

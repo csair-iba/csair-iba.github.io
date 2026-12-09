@@ -25,7 +25,7 @@ export default function BlogPage() {
             Blog
           </h1>
           <p className="font-serif text-base text-ink-muted">
-            Technical writings and research from the Systems Research @ IBA group.
+            Technical writings and research from CSAIR.
           </p>
         </section>
 

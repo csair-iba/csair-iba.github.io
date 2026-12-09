@@ -40,10 +40,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Systems Research @ IBA',
-    template: '%s | Systems Research @ IBA',
+    default: 'CSAIR: Computer Systems and Artificial Intelligence Research',
+    template: '%s | CSAIR',
   },
-  description: 'Research in systems design, architecture, and beyond.',
+  description:
+    'Computer Systems and Artificial Intelligence Research: advancing systems design, processor architecture, distributed infrastructure, and AI.',
   verification: {
     google: 'N29n66A-R6UlUUjYwMZAIOKDKWKeQFZKrrmDS__cEB8',
   },
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: SITE_URL,
-    siteName: 'Systems Research @ IBA',
+    siteName: 'CSAIR',
   },
   twitter: {
     card: 'summary_large_image',
