@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSAIR: Computer Systems and Artificial Intelligence Research</title>
+  <meta name="description" content="Computer Systems and Artificial Intelligence Research at IBA Karachi: processor architecture, operating systems, distributed inference, and machine intelligence.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CSAIR: Computer Systems and Artificial Intelligence Research">
+  <meta property="og:description" content="Computer Systems and Artificial Intelligence Research at IBA Karachi.">
+  <meta property="og:image" content="https://csair-iba.github.io/assets/opengraph-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-icon.png">
+  <script>
+    (function () {
+      var s = "system";
+      try { s = localStorage.getItem("theme") || "system"; } catch (e) {}
+      var d = matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.themeSetting = s;
+      document.documentElement.dataset.theme = s === "system" ? (d ? "dark" : "light") : s;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/" aria-label="CSAIR home">
+        <img class="brand-logo logo-light" src="/assets/brand/wordmark.svg" alt="CSAIR" width="94" height="22">
+        <img class="brand-logo logo-dark" src="/assets/brand/wordmark-dark.svg" alt="CSAIR" width="94" height="22">
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/" aria-current="page">Home</a>
+          <a href="/projects/">Projects</a>
+          <a href="/people/">People</a>
+          <a href="/blogs/">Blog</a>
+          <a href="https://github.com/csair-iba" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+        </nav>
+
+        <div class="nav-controls">
+          <button class="icon-btn theme-toggle" type="button" title="Change theme" aria-label="Change theme">
+            <svg class="icon-system" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9.173 14.83a4 4 0 1 1 5.657 -5.657"/>
+              <path d="M11.294 12.707l.174 .247a7.5 7.5 0 0 0 8.845 2.492a9 9 0 0 1 -14.671 2.914"/>
+              <path d="M3 12h1"/><path d="M12 3v1"/><path d="M5.6 5.6l.7 .7"/><path d="M3 21l18 -18"/>
+            </svg>
+            <svg class="icon-light" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 19a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z"/>
+              <path d="M18.313 16.91l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 1.218 -1.567l.102 .07z"/>
+              <path d="M7.007 16.993a1 1 0 0 1 .083 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7a1 1 0 0 1 1.414 0z"/>
+              <path d="M4 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z"/>
+              <path d="M21 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z"/>
+              <path d="M6.213 4.81l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 1.217 -1.567l.102 .07z"/>
+              <path d="M19.107 4.893a1 1 0 0 1 .083 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7a1 1 0 0 1 1.414 0z"/>
+              <path d="M12 2a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z"/>
+              <path d="M12 7a5 5 0 1 1 -4.995 5.217l-.005 -.217l.005 -.217a5 5 0 0 1 4.995 -4.783z"/>
+            </svg>
+            <svg class="icon-dark" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 1.992a10 10 0 1 0 9.236 13.838c.341 -.82 -.476 -1.644 -1.298 -1.31a6.5 6.5 0 0 1 -6.864 -10.787l.077 -.08c.551 -.63 .113 -1.653 -.758 -1.653h-.266l-.068 -.006l-.06 -.002z"/>
+            </svg>
+          </button>
+
+          <button class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-kicker">IBA Karachi</p>
+        <h1>CSAIR</h1>
+        <p class="hero-subtitle">Computer Systems and Artificial Intelligence Research</p>
+        <p class="hero-lead">
+          A student and faculty research group studying computer systems and the machine intelligence
+          that runs on them. We build across the stack, from digital logic and operating systems to
+          parallel inference, high-performance game AI, and autonomous systems.
+        </p>
+        <div class="action-row">
+          <a href="/blogs/">Read the blog &rarr;</a>
+          <a href="/projects/">Browse projects &rarr;</a>
+          <a href="https://github.com/csair-iba" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Research Directions</h2>
+        </div>
+
+        <div class="area-grid">
+          <div class="area-item">
+            <h3>Computer Architecture &amp; Hardware</h3>
+            <p>
+              Processor design on open ISAs (RISC-V), digital logic, vectorized execution, and
+              hardware-software co-design for compute-bound and embedded workloads.
+            </p>
+          </div>
+
+          <div class="area-item">
+            <h3>Operating Systems &amp; Security</h3>
+            <p>
+              Kernel scheduling, memory management, sandboxing, and OS security for constrained
+              environments and modern ML runtimes.
+            </p>
+          </div>
+
+          <div class="area-item">
+            <h3>Parallel &amp; Distributed Systems</h3>
+            <p>
+              Scalable architectures, high-performance computing, and distributed model inference
+              across clusters of resource-constrained nodes.
+            </p>
+          </div>
+
+          <div class="area-item">
+            <h3>AI, Game Theory &amp; Autonomy</h3>
+            <p>
+              Compact neural architectures, high-performance tree search and game AI, strategic
+              multi-agent systems, and autonomous navigation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Repositories</h2>
+          <a class="section-link" href="/projects/">All projects &rarr;</a>
+        </div>
+
+        <ul id="repo-list" class="repo-list" data-limit="4">
+          <li class="repo-item">
+            <div class="repo-top">
+              <a class="repo-name" href="https://github.com/csair-iba/othello" target="_blank" rel="noopener noreferrer">othello</a>
+              <div class="repo-meta">
+                <span><span class="lang-dot" style="background:#f34b7d" aria-hidden="true"></span>C++ / Python</span>
+              </div>
+            </div>
+            <p class="repo-desc">
+              AlphaZero-style Othello engine: bitboard move generation, MCTS guided by a self-play CNN, and an AVX2 forward pass.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Writing</h2>
+          <a class="section-link" href="/blogs/">All posts &rarr;</a>
+        </div>
+
+        <p class="writing-note">
+          Engineering notes, architecture write-ups, and experiment logs from ongoing work in the group.
+        </p>
+        <div class="action-row">
+          <a href="/blogs/">Visit the blog &rarr;</a>
+          <a href="/blogs/feed.xml">RSS feed &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 CSAIR, Institute of Business Administration, Karachi.</span>
+      <div class="footer-links">
+        <a href="/blogs/">Blog</a>
+        <a href="/projects/">Projects</a>
+        <a href="/people/">People</a>
+        <a href="https://github.com/csair-iba" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/projects.js"></script>
+</body>
+</html>

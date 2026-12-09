@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Not Found | CSAIR</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <script>
+    (function () {
+      var s = "system";
+      try { s = localStorage.getItem("theme") || "system"; } catch (e) {}
+      var d = matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.themeSetting = s;
+      document.documentElement.dataset.theme = s === "system" ? (d ? "dark" : "light") : s;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/" aria-label="CSAIR home">
+        <img class="brand-logo logo-light" src="/assets/brand/wordmark.svg" alt="CSAIR" width="94" height="22">
+        <img class="brand-logo logo-dark" src="/assets/brand/wordmark-dark.svg" alt="CSAIR" width="94" height="22">
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>404</h1>
+        <p style="margin-bottom:1.5rem;">This page does not exist.</p>
+        <a href="/">&larr; Back to CSAIR</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
