@@ -20,6 +20,11 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000).
 │   │   ├── mark.svg
 │   │   ├── wordmark-dark.svg
 │   │   └── wordmark.svg
+│   ├── fonts                    # Self-hosted Instrument Sans and IBM Plex Mono
+│   │   ├── FONTS.md
+│   │   ├── IBMPlexMono-LICENSE.txt
+│   │   ├── IBMPlexMono-Regular.woff2
+│   │   └── InstrumentSans.woff2
 │   ├── people                   # Member photos
 │   │   ├── muhammad_usman.webp
 │   │   └── syedtaha.webp

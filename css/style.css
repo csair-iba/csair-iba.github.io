@@ -1,3 +1,17 @@
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../assets/fonts/InstrumentSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../assets/fonts/IBMPlexMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --bg: #ffffff;
   --surface: #f7f9fc;
@@ -7,10 +21,8 @@
   --line-strong: #cbd5e1;
   --accent: #0386d6;
   --accent-hover: #0268a8;
-  --font-display: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
-  --font-serif: "Source Serif 4", Georgia, serif;
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "Instrument Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --max-width: 920px;
 }
 
@@ -74,7 +86,6 @@ button:focus-visible {
 
 h1, h2, h3, h4 {
   margin: 0;
-  font-family: var(--font-display);
   color: var(--ink);
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -235,7 +246,6 @@ code {
 }
 
 .hero-subtitle {
-  font-family: var(--font-display);
   font-size: clamp(1.2rem, 2.5vw, 1.55rem);
   font-weight: 600;
   color: var(--muted);
@@ -246,9 +256,7 @@ code {
 
 .hero-lead {
   max-width: 64ch;
-  font-family: var(--font-serif);
-  font-size: 1.1rem;
-  line-height: 1.7;
+  font-size: 1.05rem;
   color: var(--muted);
   margin-bottom: 1.75rem;
 }
@@ -272,9 +280,8 @@ code {
 
 .page-header p {
   max-width: 62ch;
-  font-family: var(--font-serif);
   color: var(--muted);
-  font-size: 1.05rem;
+  font-size: 1.025rem;
 }
 
 /* Sections */
@@ -314,10 +321,8 @@ code {
 }
 
 .area-item p {
-  font-family: var(--font-serif);
   color: var(--muted);
-  font-size: 0.98rem;
-  line-height: 1.65;
+  font-size: 0.95rem;
 }
 
 /* Repo / project list */
@@ -375,18 +380,16 @@ code {
 }
 
 .repo-desc {
-  font-family: var(--font-serif);
   color: var(--muted);
-  font-size: 0.975rem;
+  font-size: 0.95rem;
   max-width: 68ch;
 }
 
 /* Writing callout */
 .writing-note {
   max-width: 64ch;
-  font-family: var(--font-serif);
   color: var(--muted);
-  font-size: 1rem;
+  font-size: 0.975rem;
   margin-bottom: 1rem;
 }
 
@@ -446,9 +449,8 @@ code {
 }
 
 .person-bio {
-  font-family: var(--font-serif);
   color: var(--muted);
-  font-size: 0.975rem;
+  font-size: 0.95rem;
   max-width: 64ch;
   margin-bottom: 0.85rem;
 }
