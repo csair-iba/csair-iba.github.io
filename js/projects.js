@@ -4,7 +4,10 @@
 
   var limit = Number(list.dataset.limit) || 0;
   var org = "csair-iba";
-  var hidden = { site: true, blogs: true, ".github": true };
+  var hidden = { site: true, "csair-iba.github.io": true, blogs: true, ".github": true };
+  var demoLinks = {
+    othello: { href: "/othello/", label: "Play live" }
+  };
 
   var langColors = {
     C: "#555555",
@@ -73,6 +76,14 @@
           var stars = repo.stargazers_count > 0 ? "<span>&#9733; " + repo.stargazers_count + "</span>" : "";
           var updated = repo.pushed_at ? "<span>Updated " + relativeDate(repo.pushed_at) + "</span>" : "";
           var desc = repo.description || "No description provided.";
+          var demo = demoLinks[repo.name];
+          var extraLinks = demo
+            ? '<div class="repo-links"><a href="' +
+              escapeHtml(demo.href) +
+              '">' +
+              escapeHtml(demo.label) +
+              " &rarr;</a></div>"
+            : "";
           return (
             '<li class="repo-item">' +
             '<div class="repo-top">' +
@@ -90,6 +101,7 @@
             '<p class="repo-desc">' +
             escapeHtml(desc) +
             "</p>" +
+            extraLinks +
             "</li>"
           );
         })
